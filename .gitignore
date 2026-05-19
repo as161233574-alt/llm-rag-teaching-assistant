@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+.DS_Store
+
+# Large local assets
+models/
+
+# 工具链缓存
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# SQLite WAL 临时文件
+*.sqlite3-shm
+*.sqlite3-wal
+
+# 运行时生成的向量索引
+data/faiss/
+
+# 开发阶段临时报告
+OPTIMIZATION_REPORT.md
+
+# Environment variables (API keys, secrets)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
